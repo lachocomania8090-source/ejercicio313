@@ -7,13 +7,7 @@ public class Empleado {
     public Empleado (String name, String lastName, double earns) {
         this.name = name;
         this.lastName = lastName;
-
-    }
-
-    public Empleado () {
-        this.name = name;
-        this.lastName = lastName;
-
+        this.earns = earns;
     }
 
 

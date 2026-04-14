@@ -23,7 +23,7 @@ public class Main {
                     System.out.println("2. " + empleados[1].getName() + " " + empleados[1].getLastName());
                     a = sc.nextInt();
 
-                    sis.aumento(empleados[a]);
+                    sis.aumento(empleados[a - 1]);
                     break;
                 case 3:
                     System.out.println("De que empleado desea ver el salario");
